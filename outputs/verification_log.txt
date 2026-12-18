@@ -1,0 +1,18 @@
+=== python3 -I -B verify_pc2930.py ===
+PASS radial kernels vs Walsh sums and 24 explicit 256-state Hamiltonians
+PASS noncommuting product, dimer and low-order negative controls
+PASS 500 exact risk, temperature, kernel and untrapped control cases
+PASS n=1600 ideal hit probability error <= 100189/1000000
+PASS n=2304 ideal hit probability error <= 83443/1000000
+PASS n=4096 ideal hit probability error <= 62546/1000000
+Only finite checks. No hardware timing, asymptotic proof or novelty test.
+
+=== sh check_lean.sh ===
+'ThermalPrediction.conditionalRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalPrediction.bayesRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalPrediction.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalPrediction.ratioBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalPrediction.riskBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalPrediction.kernelBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalPrediction.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+

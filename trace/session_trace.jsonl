@@ -1,0 +1,665 @@
+{"timestamp": "2026-12-18T10:49:06.387Z", "seq": 1, "event": "thread.started", "summary": "thread.started"}
+{"timestamp": "2026-12-18T10:49:06.387Z", "seq": 2, "event": "turn.started", "summary": "turn.started"}
+{"timestamp": "2026-12-18T10:49:14.323Z", "seq": 3, "event": "item.completed", "summary": "I’ll start one researcher per problem in parallel, then independently check the official statements, proof gaps, and literature before writing the squad rollup."}
+{"timestamp": "2026-12-18T10:49:14.327Z", "seq": 4, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:49:14.363Z", "seq": 5, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:49:18.942Z", "seq": 6, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:49:18.969Z", "seq": 7, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:49:23.254Z", "seq": 8, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:49:23.282Z", "seq": 9, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:49:28.729Z", "seq": 10, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:49:28.957Z", "seq": 11, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n -i '[redacted]-grade-a-lab|[redacted]3|PC13558|PC2930|PC12656|sinh.gordon|IQP circuit' [redacted]"}
+{"timestamp": "2026-12-18T10:49:29.016Z", "seq": 12, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n -i '[redacted]-grade-a-lab|[redacted]3|PC13558|PC2930|PC12656|sinh.gordon|IQP circuit' [redacted]", "exit_code": 0, "output_excerpt": "<workdir> | total 16 | drwxr-xr-x@ 9 r  staff   288 Dec 18 18:49 . | drwxr-xr-x@ 3 r  staff    96 Dec 18 18:48 .. | -rw-r--r--@ 1 r  staff     0 Dec 18 18:49 FINAL_REPORT.md"}
+{"timestamp": "2026-12-18T10:49:29.018Z", "seq": 13, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:49:31.699Z", "seq": 14, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:49:31.707Z", "seq": 15, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:49:36.949Z", "seq": 16, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:49:36.958Z", "seq": 17, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:49:42.351Z", "seq": 18, "event": "item.started", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T10:49:43.652Z", "seq": 19, "event": "item.completed", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T10:49:50.701Z", "seq": 20, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:49:50.701Z", "seq": 21, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:49:50.701Z", "seq": 22, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:49:52.096Z", "seq": 23, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:49:52.096Z", "seq": 24, "event": "item.completed", "tool": "shell", "summary": "wait"}
+{"timestamp": "2026-12-18T10:50:01.169Z", "seq": 25, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:01.169Z", "seq": 26, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:50:01.169Z", "seq": 27, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:50:02.341Z", "seq": 28, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:08.736Z", "seq": 29, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:08.736Z", "seq": 30, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 ls -la ..; git status --short; command -v python3; command -v pdftotext; python3 -I -B - <<'P"}
+{"timestamp": "2026-12-18T10:50:08.743Z", "seq": 31, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:08.743Z", "seq": 32, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 ls -la ..; git status --short; command -v python3; command -v pdftotext; python3 -I -B - <<'P", "exit_code": 0, "output_excerpt": "total 0 | drwxr-xr-x@  3 r  staff    96 Dec 18 18:48 . | drwxr-xr-x@ 73 r  staff  2336 Dec 18 18:48 .. | drwxr-xr-x@  9 r  staff   288 Dec 18 18:49 squad_a | <workdir> | <workdir>"}
+{"timestamp": "2026-12-18T10:50:10.968Z", "seq": 33, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:10.968Z", "seq": 34, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:50:10.976Z", "seq": 35, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:10.976Z", "seq": 36, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:50:10.976Z", "seq": 37, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:50:10.976Z", "seq": 38, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:50:10.976Z", "seq": 39, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:50:10.976Z", "seq": 40, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:50:24.823Z", "seq": 41, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:25.722Z", "seq": 42, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:25.722Z", "seq": 43, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:50:25.722Z", "seq": 44, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:50:25.722Z", "seq": 45, "event": "item.completed", "tool": "shell", "summary": "wait"}
+{"timestamp": "2026-12-18T10:50:37.750Z", "seq": 46, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:37.750Z", "seq": 47, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python3 -I -B - <<'PY' import urllib.request,re url='https://arxiv.org/list/quant-ph/2026-12?"}
+{"timestamp": "2026-12-18T10:50:37.750Z", "seq": 48, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python3 -I -B - <<'PY' import urllib.request,re url='https://arxiv.org/list/quant-ph/2026-12?", "exit_code": 0, "output_excerpt": "<head><script>document.documentElement.classList.add('js');</script>  <title>Quantum Physics Dec 2026</title> |       <div class='paging'>Total of 1613 entries  |     <div class='morefewer'>Showing up to "}
+{"timestamp": "2026-12-18T10:50:38.383Z", "seq": 49, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:44.874Z", "seq": 50, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:44.874Z", "seq": 51, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 mktemp -d /tmp/squad_a_audit.XXXXXX'"}
+{"timestamp": "2026-12-18T10:50:44.874Z", "seq": 52, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 mktemp -d /tmp/squad_a_audit.XXXXXX'", "exit_code": 0, "output_excerpt": "/tmp/squad_a_audit.xKueks | "}
+{"timestamp": "2026-12-18T10:50:44.874Z", "seq": 53, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks && cat > listing.py <<'PY' import re,time,html,urllib.request,ha"}
+{"timestamp": "2026-12-18T10:50:45.097Z", "seq": 54, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:45.097Z", "seq": 55, "event": "item.completed", "summary": "The IQP source states the runtime bound as a conjecture. The sinh–Gordon source proves equilibrium results, so I’m checking what would establish uniqueness for the dynamics. I also screened the full GitHub manuscript index and started a month-by-month arXiv title audit."}
+{"timestamp": "2026-12-18T10:50:48.682Z", "seq": 56, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:48.682Z", "seq": 57, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks && head progress; ls; python3 -I -B - <<'PY' import importlib.ut"}
+{"timestamp": "2026-12-18T10:50:48.682Z", "seq": 58, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks && head progress; ls; python3 -I -B - <<'PY' import importlib.ut", "exit_code": 0, "output_excerpt": "quant-ph 12 1613 2612.29440 38d9698890f863498555294bc053307233165d56a3673406ea7781494e7ec903 | listing.py | progress | quant-ph-12.tsv | bs4 False | lxml False | "}
+{"timestamp": "2026-12-18T10:50:50.277Z", "seq": 59, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:54.089Z", "seq": 60, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:54.089Z", "seq": 61, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:50:54.089Z", "seq": 62, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:50:54.383Z", "seq": 63, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:58.307Z", "seq": 64, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:50:58.307Z", "seq": 65, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks && head progress && cat *.tsv | sort -u |grep -Ei '\\\\bIQP|cross."}
+{"timestamp": "2026-12-18T10:50:58.307Z", "seq": 66, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks && head progress && cat *.tsv | sort -u |grep -Ei '\\\\bIQP|cross.", "exit_code": 0, "output_excerpt": "quant-ph 12 1613 2612.29440 38d9698890f863498555294bc053307233165d56a3673406ea7781494e7ec903 | math.PR 12 635 2612.29345 5917c6f288015cab371a54d63aa6f167e9c0338433bdf46f60d351a008407119 | math-ph 12 716 2"}
+{"timestamp": "2026-12-18T10:50:59.736Z", "seq": 67, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:51:11.282Z", "seq": 68, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:51:11.282Z", "seq": 69, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:51:11.282Z", "seq": 70, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:51:11.285Z", "seq": 71, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:51:11.285Z", "seq": 72, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:51:11.285Z", "seq": 73, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:51:16.345Z", "seq": 74, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:51:17.405Z", "seq": 75, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:51:22.611Z", "seq": 76, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:51:22.611Z", "seq": 77, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:51:22.611Z", "seq": 78, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:51:22.611Z", "seq": 79, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks; tail -10 progress; cat *.tsv | sort -u | grep -Ei 'sinh|[Ss]toc"}
+{"timestamp": "2026-12-18T10:51:22.611Z", "seq": 80, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks; tail -10 progress; cat *.tsv | sort -u | grep -Ei 'sinh|[Ss]toc", "exit_code": 0, "output_excerpt": "quant-ph 12 1613 2612.29440 38d9698890f863498555294bc053307233165d56a3673406ea7781494e7ec903 | math.PR 12 635 2612.29345 5917c6f288015cab371a54d63aa6f167e9c0338433bdf46f60d351a008407119 | math-ph 12 716 2"}
+{"timestamp": "2026-12-18T10:51:24.110Z", "seq": 81, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:51:51.648Z", "seq": 82, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:51:51.648Z", "seq": 83, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:51:51.648Z", "seq": 84, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:51:52.911Z", "seq": 85, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:51:52.911Z", "seq": 86, "event": "item.completed", "tool": "shell", "summary": "collaborationsend_message"}
+{"timestamp": "2026-12-18T10:51:52.911Z", "seq": 87, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:51:52.911Z", "seq": 88, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:52:19.303Z", "seq": 89, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:52:19.303Z", "seq": 90, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:52:19.303Z", "seq": 91, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:52:19.346Z", "seq": 92, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:52:19.346Z", "seq": 93, "event": "item.completed", "tool": "shell", "summary": "collaborationsend_message"}
+{"timestamp": "2026-12-18T10:52:19.346Z", "seq": 94, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:52:19.346Z", "seq": 95, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:53:08.334Z", "seq": 96, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:53:08.667Z", "seq": 97, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:53:08.667Z", "seq": 98, "event": "item.completed", "tool": "shell", "summary": "collaborationsend_message"}
+{"timestamp": "2026-12-18T10:53:08.667Z", "seq": 99, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:53:08.667Z", "seq": 100, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:53:08.667Z", "seq": 101, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:53:08.667Z", "seq": 102, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:53:08.667Z", "seq": 103, "event": "item.completed", "tool": "shell", "summary": "collaborationsend_message"}
+{"timestamp": "2026-12-18T10:53:08.667Z", "seq": 104, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:53:08.667Z", "seq": 105, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:53:13.833Z", "seq": 106, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:53:13.833Z", "seq": 107, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 pwd; ls -la PC*; cd <workdir> ls -la; cat le"}
+{"timestamp": "2026-12-18T10:53:13.833Z", "seq": 108, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 pwd; ls -la PC*; cd <workdir> ls -la; cat le", "exit_code": 0, "output_excerpt": "<workdir> | PC12656: | total 8 | drwxr-xr-x@ 3 r  staff    96 Dec 18 18:48 . | drwxr-xr-x@ 9 r  staff   288 Dec 18 18:49 .. | -rw-r--r--@ 1 r  staff  1931 Dec 18 18:48 PROBLEM"}
+{"timestamp": "2026-12-18T10:53:14.511Z", "seq": 109, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:53:25.106Z", "seq": 110, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:53:25.106Z", "seq": 111, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks; grep ERROR progress; cat *.tsv | sort -u |grep -Ei 'sinh.?gordo"}
+{"timestamp": "2026-12-18T10:53:25.106Z", "seq": 112, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks; grep ERROR progress; cat *.tsv | sort -u |grep -Ei 'sinh.?gordo", "exit_code": 0, "output_excerpt": "2603.07344\tIntegrable deformations of the Dirac--sinh-Gordon system | 2603.10761\tFrom path integral quantization to stochastic quantization: a pedestrian's journey | 2603.14576\tIQP Born Machines under Dat"}
+{"timestamp": "2026-12-18T10:53:25.108Z", "seq": 113, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:53:25.108Z", "seq": 114, "event": "item.completed", "summary": "The IQP analysis now gives a polynomial lower bound on coefficient reads and a reason an exponential time bound would be much harder. For annealing, we have a proposed inference task where a pause distinguishes isolated low-energy states from adjacent pairs. I’m checking the alge"}
+{"timestamp": "2026-12-18T10:53:39.574Z", "seq": 115, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:53:40.918Z", "seq": 116, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:53:40.918Z", "seq": 117, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:53:40.918Z", "seq": 118, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:53:40.918Z", "seq": 119, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:53:40.918Z", "seq": 120, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:54:16.911Z", "seq": 121, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:54:16.911Z", "seq": 122, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:54:16.911Z", "seq": 123, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:54:17.229Z", "seq": 124, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:54:17.229Z", "seq": 125, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks && cat > listing.py <<'PY' import re,time,html,urllib.request,ha", "exit_code": 0, "output_excerpt": "cs.CC 2 118 2602.24178 c655381ffa4b23bffc8e224b328f42fa7a20b16b05fc7573dc3d37a31d52e580 | quant-ph 1 1279 2601.23283 8dbb52d4aa5aa72c99255edc05e3dae0df90df05889502b224413de464b081a7 | math.PR 1 413 2601.2"}
+{"timestamp": "2026-12-18T10:54:17.229Z", "seq": 126, "event": "item.completed", "tool": "shell", "summary": "collaborationsend_message"}
+{"timestamp": "2026-12-18T10:54:17.229Z", "seq": 127, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:54:17.229Z", "seq": 128, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:54:17.229Z", "seq": 129, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:54:17.229Z", "seq": 130, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:54:38.890Z", "seq": 131, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:54:38.890Z", "seq": 132, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks; grep ERROR progress; wc -l *.tsv | tail -1; cat *.tsv | cut -f1"}
+{"timestamp": "2026-12-18T10:54:38.890Z", "seq": 133, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks; grep ERROR progress; wc -l *.tsv | tail -1; cat *.tsv | cut -f1", "exit_code": 0, "output_excerpt": "   39306 total |    36267 |     7832 total |     7932 total |     2049 total |    21493 total | 2601.01920\tInterpretation of Unfair Sampling in Quantum Annealing by Node Centrality | 2601.06298\tQuantum algorithm fo"}
+{"timestamp": "2026-12-18T10:54:39.093Z", "seq": 134, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:54:39.093Z", "seq": 135, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:54:39.093Z", "seq": 136, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:54:39.093Z", "seq": 137, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:54:39.093Z", "seq": 138, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:55:22.342Z", "seq": 139, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:55:22.342Z", "seq": 140, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat [redacted] | head -40; ls PC12656; cat /tmp/squad_a_audit.xKueks/progress | cut -d' ' -f1-"}
+{"timestamp": "2026-12-18T10:55:22.342Z", "seq": 141, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat [redacted] | head -40; ls PC12656; cat /tmp/squad_a_audit.xKueks/progress | cut -d' ' -f1-", "exit_code": 0, "output_excerpt": "You are the Squad A Lead Researcher running a parallel 3-problem Grade-A research wave (`[redacted]3 Squad A`) in `<workdir>`. |  | Your 3 target problems (each has its exact"}
+{"timestamp": "2026-12-18T10:55:22.344Z", "seq": 142, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:55:26.319Z", "seq": 143, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:55:26.325Z", "seq": 144, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:55:53.495Z", "seq": 145, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:55:53.534Z", "seq": 146, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:55:53.534Z", "seq": 147, "event": "item.completed", "summary": "The arXiv screen covered 39,306 entries across four categories, with 36,267 distinct IDs after removing cross-listings. For sinh–Gordon, I’m working through a comparison argument that uses the published log-Sobolev estimate. The key check is whether the comparison survives remova"}
+{"timestamp": "2026-12-18T10:56:10.227Z", "seq": 148, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:56:10.235Z", "seq": 149, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:56:26.846Z", "seq": 150, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:56:26.881Z", "seq": 151, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:56:46.604Z", "seq": 152, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:56:46.639Z", "seq": 153, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:03.643Z", "seq": 154, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:03.906Z", "seq": 155, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:08.137Z", "seq": 156, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:08.137Z", "seq": 157, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat > PC12656/STATIC.md <<'EOF' ## 2. Uniform equilibrium estimates  All lattice sums definin"}
+{"timestamp": "2026-12-18T10:57:08.137Z", "seq": 158, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat > PC12656/STATIC.md <<'EOF' ## 2. Uniform equilibrium estimates  All lattice sums definin", "exit_code": 0, "output_excerpt": "    1430 PC12656/STATIC.md | PC12656: | total 72 | -rw-r--r--@ 1 r  staff   2947 Dec 18 18:56 PC12656.lean | -rw-r--r--@ 1 r  staff   1931 Dec 18 18:48 PROBLEM.md | -rw-r--r--@ 1 r  staff  13476 Dec 18 18:55 PR"}
+{"timestamp": "2026-12-18T10:57:08.401Z", "seq": 159, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:15.899Z", "seq": 160, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:15.899Z", "seq": 161, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat PC2930/PROOF.md'"}
+{"timestamp": "2026-12-18T10:57:15.899Z", "seq": 162, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat PC2930/PROOF.md'", "exit_code": 0, "output_excerpt": "# Inferring a thermal prediction error by selectively exciting isolated configurations |  | ## A sufficient regime |  | Consider a prediction problem for a spin model. All spins except one will be revealed. B"}
+{"timestamp": "2026-12-18T10:57:16.146Z", "seq": 163, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:44.935Z", "seq": 164, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:44.935Z", "seq": 165, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 head -80 PC12656/PC12656.lean; rg '\"'^#|section|§'\"' PC12656/PROOF.md\""}
+{"timestamp": "2026-12-18T10:57:44.935Z", "seq": 166, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 head -80 PC12656/PC12656.lean; rg '\"'^#|section|§'\"' PC12656/PROOF.md\"", "exit_code": 0, "output_excerpt": "import Mathlib.Analysis.Real.Sqrt | import Mathlib.Tactic.FieldSimp | import Mathlib.Tactic.Linarith | import Mathlib.Tactic.Positivity | import Mathlib.Tactic.Ring |  | /-! | # Scalar and finite-dimensional estima"}
+{"timestamp": "2026-12-18T10:57:46.182Z", "seq": 167, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:51.237Z", "seq": 168, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:51.237Z", "seq": 169, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat > PC2930/PC2930.lean <<'EOF' import Mathlib.Data.Real.Basic import Mathlib.Tactic.FieldSi"}
+{"timestamp": "2026-12-18T10:57:51.237Z", "seq": 170, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat > PC2930/PC2930.lean <<'EOF' import Mathlib.Data.Real.Basic import Mathlib.Tactic.FieldSi", "exit_code": 0}
+{"timestamp": "2026-12-18T10:57:51.237Z", "seq": 171, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 file=\"$PWD/PC2930/PC2930.lean\"; cd <workdir> "}
+{"timestamp": "2026-12-18T10:57:51.251Z", "seq": 172, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:51.251Z", "seq": 173, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 file=\"$PWD/PC2930/PC2930.lean\"; cd <workdir> ", "exit_code": 1, "output_excerpt": "<workdir> warning:  | 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by |  | import Mathlib.Basic.Real.Basic | <workdir>"}
+{"timestamp": "2026-12-18T10:57:54.405Z", "seq": 174, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:55.729Z", "seq": 175, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:58.853Z", "seq": 176, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:58.853Z", "seq": 177, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -i '' -e 's/Mathlib.Data.Real.Basic/Mathlib.Basic.Real.Basic/' -e 's/\"'^def numerator/non"}
+{"timestamp": "2026-12-18T10:57:58.853Z", "seq": 178, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -i '' -e 's/Mathlib.Data.Real.Basic/Mathlib.Basic.Real.Basic/' -e 's/\"'^def numerator/non", "exit_code": 0, "output_excerpt": "    1223 PC12656/PC12656.lean |      250 PC12656/PROBLEM.md |     3961 PC12656/PROOF.md |     1430 PC12656/STATIC.md |      228 PC13558/PROBLEM.md |     1532 PC13558/[redacted] |      359 PC13558/check_moments.py | "}
+{"timestamp": "2026-12-18T10:57:58.853Z", "seq": 179, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 file=\"$PWD/PC2930/PC2930.lean\"; cd <workdir> "}
+{"timestamp": "2026-12-18T10:57:59.138Z", "seq": 180, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:57:59.138Z", "seq": 181, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 file=\"$PWD/PC2930/PC2930.lean\"; cd <workdir> ", "exit_code": 0, "output_excerpt": "'ThermalPrediction.conditionalRisk' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ThermalPrediction.bayesRisk' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ThermalPredicti"}
+{"timestamp": "2026-12-18T10:58:02.426Z", "seq": 182, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:02.426Z", "seq": 183, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 tail -65 PC2930/PROOF.md; head -68 PC12656/PROOF.md'"}
+{"timestamp": "2026-12-18T10:58:02.426Z", "seq": 184, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 tail -65 PC2930/PROOF.md; head -68 PC12656/PROOF.md'", "exit_code": 0, "output_excerpt": "For sufficiently large \\(n\\), the error in (1) and the systematic error in (3) are each at most \\(\\varepsilon/16\\). Allow an additional \\(\\varepsilon/16\\) of hit probability error for implementation. "}
+{"timestamp": "2026-12-18T10:58:02.649Z", "seq": 185, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:05.829Z", "seq": 186, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:05.829Z", "seq": 187, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '66,\"'$p'\"' PC12656/PROOF.md\""}
+{"timestamp": "2026-12-18T10:58:05.829Z", "seq": 188, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '66,\"'$p'\"' PC12656/PROOF.md\"", "exit_code": 0, "output_excerpt": "For a smooth space-time cutoff \\(\\eta\\) inside the cylinder we obtain | \\[ |  {\\bf E}\\left[ |  \\|\\eta v_h\\|_{L^2_tH_h^{2-s}}^2+ |  \\|\\partial_t(\\eta v_h)\\|_{L^2_tH_h^{-s}}^2\\right]\\le C_\\eta.   \\tag{5} | \\] | Her"}
+{"timestamp": "2026-12-18T10:58:06.113Z", "seq": 189, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:18.237Z", "seq": 190, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:18.237Z", "seq": 191, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat PC13558/[redacted]; ls -l PC*/'"}
+{"timestamp": "2026-12-18T10:58:18.237Z", "seq": 192, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat PC13558/[redacted]; ls -l PC*/'", "exit_code": 0, "output_excerpt": "VERDICT: HOLD |  | # PC-13558 · Uniform cubic IQP cross-entropy |  | A positive answer would separate $\\mathsf P$ from $\\mathsf{PP}$. An explicit polynomial-space search below succeeds with inverse-polynomial"}
+{"timestamp": "2026-12-18T10:58:18.271Z", "seq": 193, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:26.656Z", "seq": 194, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:26.656Z", "seq": 195, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:58:26.656Z", "seq": 196, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:58:26.656Z", "seq": 197, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:58:26.658Z", "seq": 198, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:26.658Z", "seq": 199, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:58:26.658Z", "seq": 200, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:58:26.658Z", "seq": 201, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:58:37.553Z", "seq": 202, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:38.561Z", "seq": 203, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:38.561Z", "seq": 204, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:58:38.561Z", "seq": 205, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:58:38.561Z", "seq": 206, "event": "item.completed", "tool": "shell", "summary": "wait"}
+{"timestamp": "2026-12-18T10:58:44.708Z", "seq": 207, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:44.708Z", "seq": 208, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 wc -l PC*/*.md; cat /tmp/squad_a_audit.xKueks/*.tsv | sort -u | grep -Ei 'exponential (model|"}
+{"timestamp": "2026-12-18T10:58:44.708Z", "seq": 209, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 wc -l PC*/*.md; cat /tmp/squad_a_audit.xKueks/*.tsv | sort -u | grep -Ei 'exponential (model|", "exit_code": 0, "output_excerpt": "      26 PC12656/PROBLEM.md |      238 PC12656/PROOF.md |      116 PC12656/STATIC.md |       21 PC13558/PROBLEM.md |       82 PC13558/[redacted] |       25 PC2930/PROBLEM.md |      231 PC2930/PROOF.md |      739 tot"}
+{"timestamp": "2026-12-18T10:58:46.107Z", "seq": 210, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:54.954Z", "seq": 211, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:58:54.954Z", "seq": 212, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:58:54.954Z", "seq": 213, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:58:54.960Z", "seq": 214, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:02.774Z", "seq": 215, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:03.088Z", "seq": 216, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:03.088Z", "seq": 217, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:59:03.088Z", "seq": 218, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:59:07.459Z", "seq": 219, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:07.459Z", "seq": 220, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 tail -78 PC12656/PROOF.md; ls -l PC*'"}
+{"timestamp": "2026-12-18T10:59:07.459Z", "seq": 221, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 tail -78 PC12656/PROOF.md; ls -l PC*'", "exit_code": 0, "output_excerpt": " \\tag{6.1} | $$ | Here $B$ is independent Brownian motion with generator $a\\Delta$, and $\\kappa>0$ is independent of $\\delta,s,t$. Interchanging the two test functions and reversing Brownian paths gives t"}
+{"timestamp": "2026-12-18T10:59:07.694Z", "seq": 222, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:15.115Z", "seq": 223, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:15.115Z", "seq": 224, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '/\"'^## 5'\"\\\\./,/\"'^## 6'\"\\\\./p' PC12656/PROOF.md; rg -i '6\\\\.3|[redacted]|[redacted]|[redacted]|ope"}
+{"timestamp": "2026-12-18T10:59:15.115Z", "seq": 225, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '/\"'^## 5'\"\\\\./,/\"'^## 6'\"\\\\./p' PC12656/PROOF.md; rg -i '6\\\\.3|[redacted]|[redacted]|[redacted]|ope", "exit_code": 1, "output_excerpt": "## 5. Growth and initial traces |  | We show that on any compact time interval strictly inside the evolution there are finite random $C,m$ such that | $$ |                     |w(t,x)|\\le C(1+|x|)^m.         "}
+{"timestamp": "2026-12-18T10:59:16.471Z", "seq": 226, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:19.008Z", "seq": 227, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:19.008Z", "seq": 228, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:59:19.008Z", "seq": 229, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:59:19.016Z", "seq": 230, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:29.269Z", "seq": 231, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:30.201Z", "seq": 232, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:30.201Z", "seq": 233, "event": "item.completed", "summary": "The annealing companion compiled under Lean 4.35.0 with warnings treated as errors. All seven printed theorems use only the permitted axioms. I’m now reviewing the full proofs, especially the annealing access model and which tempered-field evolutions the sinh–Gordon comparison co"}
+{"timestamp": "2026-12-18T10:59:33.173Z", "seq": 234, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:33.173Z", "seq": 235, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 wc -l PC*/*; grep -n 'TODO\\\\|FIXME\\\\|§\\\\|STATIC-SECTION\\\\|KILLING-SECTION\\\\|operatorname\\\\|\\\\"}
+{"timestamp": "2026-12-18T10:59:33.173Z", "seq": 236, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 wc -l PC*/*; grep -n 'TODO\\\\|FIXME\\\\|§\\\\|STATIC-SECTION\\\\|KILLING-SECTION\\\\|operatorname\\\\|\\\\", "exit_code": 0, "output_excerpt": "     127 PC12656/PC12656.lean |       26 PC12656/PROBLEM.md |      350 PC12656/PROOF.md |      187 PC12656/verify_pc12656.py |       21 PC13558/PROBLEM.md |       82 PC13558/[redacted] |       51 PC13558/check_mom"}
+{"timestamp": "2026-12-18T10:59:33.430Z", "seq": 237, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:38.319Z", "seq": 238, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:38.319Z", "seq": 239, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat PC12656/verify_pc12656.py; cat PC2930/verify_pc2930.py'"}
+{"timestamp": "2026-12-18T10:59:38.319Z", "seq": 240, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat PC12656/verify_pc12656.py; cat PC2930/verify_pc2930.py'", "exit_code": 0, "output_excerpt": "\"\"\"Exact finite checks for the massless sinh-Gordon estimates. |  | Run with python3 -I -B verify_pc12656.py. The finite models are diagnostics. | They do not establish limits, identify random measures or p"}
+{"timestamp": "2026-12-18T10:59:38.985Z", "seq": 241, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:44.360Z", "seq": 242, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:44.360Z", "seq": 243, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 set -e python3 -I -B PC2930/verify_pc2930.py python3 -I -B PC12656/verify_pc12656.py root=\"$P"}
+{"timestamp": "2026-12-18T10:59:44.363Z", "seq": 244, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:57.459Z", "seq": 245, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:59.111Z", "seq": 246, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:59:59.111Z", "seq": 247, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 set -e python3 -I -B PC2930/verify_pc2930.py python3 -I -B PC12656/verify_pc12656.py root=\"$P", "exit_code": 0, "output_excerpt": "PASS radial kernels vs Walsh sums and 24 explicit 256-state Hamiltonians | PASS noncommuting product, dimer and low-order negative controls | PASS 500 exact risk, temperature, kernel and untrapped control"}
+{"timestamp": "2026-12-18T10:59:59.111Z", "seq": 248, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:59:59.111Z", "seq": 249, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:59:59.111Z", "seq": 250, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:59:59.111Z", "seq": 251, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:00:09.516Z", "seq": 252, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:09.516Z", "seq": 253, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:00:09.516Z", "seq": 254, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:00:11.108Z", "seq": 255, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:11.108Z", "seq": 256, "event": "item.completed", "tool": "shell", "summary": "collaborationlist_agents"}
+{"timestamp": "2026-12-18T11:00:17.520Z", "seq": 257, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:17.520Z", "seq": 258, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:00:17.520Z", "seq": 259, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:00:17.804Z", "seq": 260, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:26.905Z", "seq": 261, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:26.905Z", "seq": 262, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat /tmp/squad_a_audit.xKueks/progress | sort -k1,1 -k2n,2 | cut -d' ' -f1-4; rg -n '\"'^(##|#"}
+{"timestamp": "2026-12-18T11:00:26.905Z", "seq": 263, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat /tmp/squad_a_audit.xKueks/progress | sort -k1,1 -k2n,2 | cut -d' ' -f1-4; rg -n '\"'^(##|#", "exit_code": 0, "output_excerpt": "cs.CC 1 73 2601.23229 | cs.CC 2 118 2602.24178 | cs.CC 3 109 2603.29809 | cs.CC 4 125 2604.28186 | cs.CC 5 132 2605.31269 | cs.CC 6 122 2606.31974 | cs.CC 7 133 2607.29672 | cs.CC 8 161 2608.31120 | cs.CC 9 245 2609."}
+{"timestamp": "2026-12-18T11:00:27.132Z", "seq": 264, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:30.437Z", "seq": 265, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:30.437Z", "seq": 266, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 ls -l PC*/; head -20 PC12656/PROOF.md rg -n \\\"unique|zero boundary|positive|\\\\?\\\\?\\\" PC2930/P"}
+{"timestamp": "2026-12-18T11:00:30.437Z", "seq": 267, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 ls -l PC*/; head -20 PC12656/PROOF.md rg -n \\\"unique|zero boundary|positive|\\\\?\\\\?\\\" PC2930/P", "exit_code": 0, "output_excerpt": "PC12656/: | total 136 | -rw-r--r--@ 1 r  staff   5600 Dec 18 18:57 PC12656.lean | -rw-r--r--@ 1 r  staff   1931 Dec 18 18:48 PROBLEM.md | -rw-r--r--@ 1 r  staff  47949 Dec 18 19:00 PROOF.md | -rw-r--r--@ 1 r  s"}
+{"timestamp": "2026-12-18T11:00:30.740Z", "seq": 268, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:36.024Z", "seq": 269, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:36.024Z", "seq": 270, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n 'constant one-time|common initial|initial field|admissible|positive half-line|zero trac"}
+{"timestamp": "2026-12-18T11:00:36.024Z", "seq": 271, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n 'constant one-time|common initial|initial field|admissible|positive half-line|zero trac", "exit_code": 0, "output_excerpt": "15:**Theorem.** There is a stationary Markov solution of (1) whose marginal is the zero-Dirichlet exhaustion Gibbs law with translation-invariant counterterm. This is the only invariant probability la"}
+{"timestamp": "2026-12-18T11:00:36.316Z", "seq": 272, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:43.754Z", "seq": 273, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:43.754Z", "seq": 274, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '256,280p' PC12656/PROOF.md; head -50 PC12656/PROOF.md\""}
+{"timestamp": "2026-12-18T11:00:43.754Z", "seq": 275, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '256,280p' PC12656/PROOF.md; head -50 PC12656/PROOF.md\"", "exit_code": 0, "output_excerpt": "Use cylinders $Q_r$ with spatial ball of radius $r$ about $z$ and time intervals enlarged from the fixed interval by $r$ times a fixed small margin, $1\\le r\\le2$. Put $I_r=\\int_{Q_r} w^2$. For $1\\le r"}
+{"timestamp": "2026-12-18T11:00:45.165Z", "seq": 276, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:48.551Z", "seq": 277, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:48.551Z", "seq": 278, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:00:48.551Z", "seq": 279, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:00:48.560Z", "seq": 280, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:56.410Z", "seq": 281, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:56.666Z", "seq": 282, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:00:56.666Z", "seq": 283, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:00:56.666Z", "seq": 284, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:01:08.554Z", "seq": 285, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:01:08.554Z", "seq": 286, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 ls -l PC*/; grep -n -E 'STATIC|TODO|FIXME|TBD|XXX|[pool]|[pool]|[redacted]|6\\\\.3' PC*/PROOF.md || true; se"}
+{"timestamp": "2026-12-18T11:01:08.554Z", "seq": 287, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 ls -l PC*/; grep -n -E 'STATIC|TODO|FIXME|TBD|XXX|[pool]|[pool]|[redacted]|6\\\\.3' PC*/PROOF.md || true; se", "exit_code": 0, "output_excerpt": "PC12656/: | total 136 | -rw-r--r--@ 1 r  staff   5600 Dec 18 18:57 PC12656.lean | -rw-r--r--@ 1 r  staff   1931 Dec 18 18:48 PROBLEM.md | -rw-r--r--@ 1 r  staff  47949 Dec 18 19:00 PROOF.md | -rw-r--r--@ 1 r  s"}
+{"timestamp": "2026-12-18T11:01:08.559Z", "seq": 288, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:01:08.559Z", "seq": 289, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:01:08.559Z", "seq": 290, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:01:29.491Z", "seq": 291, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:01:29.569Z", "seq": 292, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:01:29.569Z", "seq": 293, "event": "item.completed", "summary": "Both Lean files and all three offline checks passed on my rerun. The IQP problem remains on hold because the lower bound only controls how many coefficients an algorithm reads. I’m adding the fixed-domain Gibbs calculation to make the sinh–Gordon normalization and boundary limit "}
+{"timestamp": "2026-12-18T11:01:45.646Z", "seq": 294, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:01:45.893Z", "seq": 295, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:01:51.442Z", "seq": 296, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:01:51.442Z", "seq": 297, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n 'For the zero-boundary|\"'^## [34]|''^### 3'\"\\\\.' PC12656/PROOF.md; ls PC*/[redacted]\""}
+{"timestamp": "2026-12-18T11:01:51.442Z", "seq": 298, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n 'For the zero-boundary|\"'^## [34]|''^### 3'\"\\\\.' PC12656/PROOF.md; ls PC*/[redacted]\"", "exit_code": 0, "output_excerpt": "88:## 3. Construction of stationary solutions | 90:### 3.1. Approximations and the Gaussian normalization | 121:### 3.2. Compactness on interior cylinders | 146:### 3.3. Identification of the limiting drift"}
+{"timestamp": "2026-12-18T11:01:51.444Z", "seq": 299, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:01:59.580Z", "seq": 300, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:01:59.906Z", "seq": 301, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:01:59.906Z", "seq": 302, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:01:59.906Z", "seq": 303, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:02:07.212Z", "seq": 304, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:02:07.212Z", "seq": 305, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python3 -I -B - <<'PY' from pathlib import Path p=Path('PC12656/PROOF.md') s=p.read_text() i="}
+{"timestamp": "2026-12-18T11:02:07.212Z", "seq": 306, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python3 -I -B - <<'PY' from pathlib import Path p=Path('PC12656/PROOF.md') s=p.read_text() i=", "exit_code": 0, "output_excerpt": "1:# Invariant distribution of the planar massless sinh–Gordon equation | 3:## 1. Statement and strategy | 21:## 2. Uniform equilibrium estimates | 88:## 3. Construction of stationary solutions | 90:### 3.1. A"}
+{"timestamp": "2026-12-18T11:02:07.236Z", "seq": 307, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:02:24.624Z", "seq": 308, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:02:24.958Z", "seq": 309, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:02:55.291Z", "seq": 310, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:02:55.291Z", "seq": 311, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 tail -9 PC12656/PROOF.md; ls -l PC*/[redacted]; rg -n '[redacted]|[pool]|[pool]|6\\\\.3|[redacted]|[redacted]|[redacted]"}
+{"timestamp": "2026-12-18T11:02:55.291Z", "seq": 312, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 tail -9 PC12656/PROOF.md; ls -l PC*/[redacted]; rg -n '[redacted]|[pool]|[pool]|6\\\\.3|[redacted]|[redacted]|[redacted]", "exit_code": 0, "output_excerpt": "The last term tends to zero by the explicit Gaussian density, since $f$ has fixed compact support. By (13), Fatou's lemma and (6.1), | $$ |  {\\bf E}\\!\\left[{\\bf1}_{A_m}\\int f u_{s+T}\\right] |  \\le e^{-\\kapp"}
+{"timestamp": "2026-12-18T11:02:55.329Z", "seq": 313, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:02:55.329Z", "seq": 314, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:02:55.329Z", "seq": 315, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:02:59.000Z", "seq": 316, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:02:59.005Z", "seq": 317, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:02:59.005Z", "seq": 318, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:02:59.005Z", "seq": 319, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:03:02.075Z", "seq": 320, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:03:02.341Z", "seq": 321, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:03:15.234Z", "seq": 322, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:03:15.234Z", "seq": 323, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat PC2930/[redacted]; rg -n 'product|almost every|Theorem\\\\.' PC12656/PROOF.md | head -10\""}
+{"timestamp": "2026-12-18T11:03:15.234Z", "seq": 324, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat PC2930/[redacted]; rg -n 'product|almost every|Theorem\\\\.' PC12656/PROOF.md | head -10\"", "exit_code": 0, "output_excerpt": "VERDICT: GRADE_A_CANDIDATE |  | # PC-2930 — A sufficient instance and schedule regime for inference |  | [The statement](PROBLEM.md) asks when a gain *can* occur in a learning **or** inference task. [The proo"}
+{"timestamp": "2026-12-18T11:03:15.240Z", "seq": 325, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:03:32.118Z", "seq": 326, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:03:32.150Z", "seq": 327, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:03:42.849Z", "seq": 328, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:03:43.159Z", "seq": 329, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:03:56.200Z", "seq": 330, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:03:56.200Z", "seq": 331, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python3 -I -B - <<'PY' from pathlib import Path p=Path('PC12656/PROOF.md') s=p.read_text() i="}
+{"timestamp": "2026-12-18T11:03:56.200Z", "seq": 332, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python3 -I -B - <<'PY' from pathlib import Path p=Path('PC12656/PROOF.md') s=p.read_text() i=", "exit_code": 0, "output_excerpt": "-rw-r--r--@ 1 r  staff  11493 Dec 18 18:56 PC13558/[redacted] | -rw-r--r--@ 1 r  staff  13026 Dec 18 19:02 PC2930/[redacted] | Call an initial field admissible if it admits a solution of (1) on the half-lin"}
+{"timestamp": "2026-12-18T11:03:56.538Z", "seq": 333, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:02.505Z", "seq": 334, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:02.505Z", "seq": 335, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '28,80p' PC2930/[redacted]; ls PC12656\""}
+{"timestamp": "2026-12-18T11:04:02.505Z", "seq": 336, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '28,80p' PC2930/[redacted]; ls PC12656\"", "exit_code": 0, "output_excerpt": " | ## Literature audit through 18 December 2026 |  | The source review [§IV.3](https://arxiv.org/html/2605.06857v1#S4.SS3) motivates making a downstream task and comparator explicit. [El-Yazizi and Koshka]("}
+{"timestamp": "2026-12-18T11:04:03.816Z", "seq": 337, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:09.156Z", "seq": 338, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:09.156Z", "seq": 339, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:04:09.156Z", "seq": 340, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:04:09.520Z", "seq": 341, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:14.195Z", "seq": 342, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:14.195Z", "seq": 343, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n -i 'strong markov|[redacted]|[redacted]|[redacted]|6\\\\.3|[redacted]|[redacted]|[redacted]|<workdir>"}
+{"timestamp": "2026-12-18T11:04:14.195Z", "seq": 344, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n -i 'strong markov|[redacted]|[redacted]|[redacted]|6\\\\.3|[redacted]|[redacted]|[redacted]|<workdir>", "exit_code": 0, "output_excerpt": "PC12656/PROOF.md:179:Indeed the killed kernel is bounded by the plane kernel. For times at least one its uniform bound is $C_R e^{-c_R t}$ by the sine basis. In each coordinate the normalized eigenfun"}
+{"timestamp": "2026-12-18T11:04:14.494Z", "seq": 345, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:20.507Z", "seq": 346, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:20.507Z", "seq": 347, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat PC12656/[redacted]'"}
+{"timestamp": "2026-12-18T11:04:20.507Z", "seq": 348, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat PC12656/[redacted]'", "exit_code": 0, "output_excerpt": "VERDICT: GRADE_A_CANDIDATE |  | # PC-12656 · Invariant law of the massless planar sinh–Gordon dynamics |  | **Answer.** Yes to both questions. For $\\mu>0$ and $0<b^2<1/2$, the unique invariant law is the Eucl"}
+{"timestamp": "2026-12-18T11:04:20.742Z", "seq": 349, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:24.388Z", "seq": 350, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:24.388Z", "seq": 351, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '23,31p' PC12656/[redacted]; grep -E '[pool]|[pool]|[redacted]|6\\\\.3|[redacted]|[redacted]|[redacted]|: ' PC*/P"}
+{"timestamp": "2026-12-18T11:04:24.388Z", "seq": 352, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '23,31p' PC12656/[redacted]; grep -E '[pool]|[pool]|[redacted]|6\\\\.3|[redacted]|[redacted]|[redacted]|: ' PC*/P", "exit_code": 0, "output_excerpt": "| §4 | Kato inequalities (10) with singular measure killing | One-sided differentiation in time and a dyadic heat-potential estimate exclude atoms of the signed source. The same estimate identifies th"}
+{"timestamp": "2026-12-18T11:04:24.661Z", "seq": 353, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:32.610Z", "seq": 354, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:32.610Z", "seq": 355, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '32,34p' PC12656/[redacted]; rg -n '(\\\\\\\\mathcal T_t|\\\\\\\\tag\\\\{6|\\\\\"'$'\"\\\\\"'$)'\"' PC126"}
+{"timestamp": "2026-12-18T11:04:32.610Z", "seq": 356, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 sed -n '32,34p' PC12656/[redacted]; rg -n '(\\\\\\\\mathcal T_t|\\\\\\\\tag\\\\{6|\\\\\"'$'\"\\\\\"'$)'\"' PC126", "exit_code": 0, "output_excerpt": "The audit included title screening of every January–December 2026 monthly listing available on 18 December in [math.PR](https://arxiv.org/list/math.PR/2026-12?skip=0&show=2000), [math-ph](https://arxi"}
+{"timestamp": "2026-12-18T11:04:32.612Z", "seq": 357, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:32.612Z", "seq": 358, "event": "item.completed", "summary": "The sinh–Gordon proof now includes the Dirichlet boundary calculation and constructs transition probabilities for every initial field admitting the specified evolution. I’m checking that the reports state that scope consistently and distinguish the analytical arguments from the f"}
+{"timestamp": "2026-12-18T11:04:36.227Z", "seq": 359, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:37.386Z", "seq": 360, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:41.765Z", "seq": 361, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:41.765Z", "seq": 362, "event": "item.started", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T11:04:41.765Z", "seq": 363, "event": "item.completed", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T11:04:42.099Z", "seq": 364, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:48.858Z", "seq": 365, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:48.858Z", "seq": 366, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 head -30 PC12656/[redacted]; grep -n 'VERDICT' PC*/[redacted]; rg -n '[redacted]|[pool]|[pool]|6\\\\.3|[redacted]|o"}
+{"timestamp": "2026-12-18T11:04:48.858Z", "seq": 367, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 head -30 PC12656/[redacted]; grep -n 'VERDICT' PC*/[redacted]; rg -n '[redacted]|[pool]|[pool]|6\\\\.3|[redacted]|o", "exit_code": 0, "output_excerpt": "VERDICT: GRADE_A_CANDIDATE |  | # PC-12656 · Invariant law of the massless planar sinh–Gordon dynamics |  | **Answer.** Yes to both questions. For $\\mu>0$ and $0<b^2<1/2$, the unique invariant law is the Eucl"}
+{"timestamp": "2026-12-18T11:04:48.869Z", "seq": 368, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:48.869Z", "seq": 369, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:04:48.869Z", "seq": 370, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T11:04:52.551Z", "seq": 371, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:04:52.934Z", "seq": 372, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:00.393Z", "seq": 373, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:00.393Z", "seq": 374, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 grep -m3 -n -E '∞|infin|oo\\\\}' PC12656/PROOF.md; ls -la PC*/; which pandoc; which katex; comm"}
+{"timestamp": "2026-12-18T11:05:00.393Z", "seq": 375, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 grep -m3 -n -E '∞|infin|oo\\\\}' PC12656/PROOF.md; ls -la PC*/; which pandoc; which katex; comm", "exit_code": 0, "output_excerpt": "92:Use square tori or squares with zero exterior data, mesh $h\\downarrow0$, side $R\\uparrow+∞$, centered at the origin. The stationary finite-dimensional gradient diffusion is | 99:Let $X_h$ be the stat"}
+{"timestamp": "2026-12-18T11:05:00.692Z", "seq": 376, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:11.768Z", "seq": 377, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:11.768Z", "seq": 378, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n '[redacted]|∞|<->|[a-z]{3}\\\\*\\\\*|\\\\b[0-9]\\\\.[0-9]\\\\.' PC2930/PROOF.md | head -12; rg -n '\\\\|"}
+{"timestamp": "2026-12-18T11:05:11.768Z", "seq": 379, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n '[redacted]|∞|<->|[a-z]{3}\\\\*\\\\*|\\\\b[0-9]\\\\.[0-9]\\\\.' PC2930/PROOF.md | head -12; rg -n '\\\\|", "exit_code": 0, "output_excerpt": "9:We use two operational comparisons. The main one measures **energy queries to reach a prescribed accuracy**, including those used to implement the evolution. The second compares sample counts with a"}
+{"timestamp": "2026-12-18T11:05:12.110Z", "seq": 380, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:21.514Z", "seq": 381, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:21.514Z", "seq": 382, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python3 -I -B - <<'PY' from pathlib import Path p=Path('PC2930/[redacted]') s=p.read_text() s="}
+{"timestamp": "2026-12-18T11:05:21.514Z", "seq": 383, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 python3 -I -B - <<'PY' from pathlib import Path p=Path('PC2930/[redacted]') s=p.read_text() s=", "exit_code": 0, "output_excerpt": "* [Kim, Gyhm and Park, Physical Review E 113, 035302 (2026)](https://doi.org/10.1103/2g6m-whm2) report faster RBM training convergence and lower validation error in a diabatic protocol aimed at contro"}
+{"timestamp": "2026-12-18T11:05:21.900Z", "seq": 384, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:25.188Z", "seq": 385, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:25.188Z", "seq": 386, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 set -e python3 -I -B - <<'PY' from pathlib import Path import re for p in Path('.').glob('PC*"}
+{"timestamp": "2026-12-18T11:05:25.188Z", "seq": 387, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 set -e python3 -I -B - <<'PY' from pathlib import Path import re for p in Path('.').glob('PC*", "exit_code": 1, "output_excerpt": "PC12656/PROOF.md 541 | PC2930/PROOF.md 275 | L3 programming layer <2026-03-20> | (<workdir> | Document Class: article 2025/01/22 v1.4n Standard LaTeX docum"}
+{"timestamp": "2026-12-18T11:05:25.642Z", "seq": 388, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:31.022Z", "seq": 389, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:31.022Z", "seq": 390, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 set -e python3 -I -B - <<'PY' from pathlib import Path import re for p in Path('.').glob('PC*"}
+{"timestamp": "2026-12-18T11:05:31.022Z", "seq": 391, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 set -e python3 -I -B - <<'PY' from pathlib import Path import re for p in Path('.').glob('PC*", "exit_code": 0, "output_excerpt": "PC12656/PROOF.md 541 | PC2930/PROOF.md 275 | pdfTeX warning: \\pdfdraftmode enabled, not changing output pdf | Transcript written on PC12656.log. | pdfTeX warning: \\pdfdraftmode enabled, not changing output pd"}
+{"timestamp": "2026-12-18T11:05:32.393Z", "seq": 392, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:37.528Z", "seq": 393, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:37.528Z", "seq": 394, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:05:37.528Z", "seq": 395, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:05:37.838Z", "seq": 396, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:43.361Z", "seq": 397, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:43.361Z", "seq": 398, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n '\"'^#|''^VERDICT|'\"\\\\[\\\\[|(?i:hold)|PC[0-9]+\\\\.lean|[<>]\"'!--'\"' PC*/[redacted]\""}
+{"timestamp": "2026-12-18T11:05:43.361Z", "seq": 399, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 rg -n '\"'^#|''^VERDICT|'\"\\\\[\\\\[|(?i:hold)|PC[0-9]+\\\\.lean|[<>]\"'!--'\"' PC*/[redacted]\"", "exit_code": 0, "output_excerpt": "PC12656/[redacted]:1:VERDICT: GRADE_A_CANDIDATE | PC12656/[redacted]:3:# PC-12656 · Invariant law of the massless planar sinh–Gordon dynamics | PC12656/[redacted]:7:## Scope of the claim | PC12656/[redacted]:15"}
+{"timestamp": "2026-12-18T11:05:44.861Z", "seq": 400, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:54.997Z", "seq": 401, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:05:54.997Z", "seq": 402, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:05:54.997Z", "seq": 403, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:05:55.414Z", "seq": 404, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:06:00.523Z", "seq": 405, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:06:00.523Z", "seq": 406, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks cat > latest.py <<'PY' from urllib.request import urlopen from p"}
+{"timestamp": "2026-12-18T11:06:05.534Z", "seq": 407, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:06:08.430Z", "seq": 408, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:06:09.333Z", "seq": 409, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:06:14.765Z", "seq": 410, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:06:14.765Z", "seq": 411, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cd /tmp/squad_a_audit.xKueks cat > latest.py <<'PY' from urllib.request import urlopen from p", "exit_code": 0, "output_excerpt": "math.PR ['<h3>Showing new listings for Friday, 18 December 2026</h3>'] 76 76 | 2612.28431 Witten Laplacian method for Gibbs point processes: exponential decay of correlations | 2606.07757 REM universality"}
+{"timestamp": "2026-12-18T11:06:16.046Z", "seq": 412, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:06:48.046Z", "seq": 413, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:06:48.046Z", "seq": 414, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:06:48.046Z", "seq": 415, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T11:06:48.055Z", "seq": 416, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:06:48.055Z", "seq": 417, "event": "item.completed", "summary": "The final 18 December daily-listing check found no matching solution. I’m writing the rollup with two candidate verdicts and one hold, then checking the links, proof text, Lean axiom reports, and verifier outputs together."}
+{"timestamp": "2026-12-18T11:07:06.986Z", "seq": 418, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:07:07.335Z", "seq": 419, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:07:23.248Z", "seq": 420, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:07:23.248Z", "seq": 421, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat > SQUAD_SUMMARY.md <<'EOF' # [redacted]3 Squad A · Research summary  **18 December 2026 · Two "}
+{"timestamp": "2026-12-18T11:07:23.248Z", "seq": 422, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 cat > SQUAD_SUMMARY.md <<'EOF' # [redacted]3 Squad A · Research summary  **18 December 2026 · Two ", "exit_code": 0, "output_excerpt": "    1096 SQUAD_SUMMARY.md | leanprover/lean4:v4.35.0 | "}
+{"timestamp": "2026-12-18T11:07:24.919Z", "seq": 423, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:07:29.773Z", "seq": 424, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:07:29.773Z", "seq": 425, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 set -e root=\"$PWD\" logs=\"/tmp/squad_a_audit.xKueks\" for id in 2930 12656; do  (  cd <workdir>"}
+{"timestamp": "2026-12-18T11:07:34.779Z", "seq": 426, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:07:38.635Z", "seq": 427, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:07:39.419Z", "seq": 428, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:07:39.419Z", "seq": 429, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:07:39.419Z", "seq": 430, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 set -e root=\"$PWD\" logs=\"/tmp/squad_a_audit.xKueks\" for id in 2930 12656; do  (  cd <workdir>", "exit_code": 0, "output_excerpt": "'ThermalPrediction.conditionalRisk' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ThermalPrediction.bayesRisk' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ThermalPredicti"}
+{"timestamp": "2026-12-18T11:07:39.419Z", "seq": 431, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T11:07:49.401Z", "seq": 432, "event": "item.completed", "summary": "**[redacted]3 Squad A completed — 2 Grade-A candidates, 1 HOLD.**  | Problem | Verdict | Decisive finding | |---|---|---| | [PC-13558](PC13558/[redacted]) | **HOLD** | Polynomial input-query lower bound established. The requested exponential runtime lower bound remains unresolved. | | "}
+{"timestamp": "2026-12-18T11:07:49.413Z", "seq": 433, "event": "turn.completed", "summary": "turn.completed"}
+{"timestamp": "2026-12-18T13:17:29.467Z", "seq": 434, "event": "thread.started", "summary": "thread.started"}
+{"timestamp": "2026-12-18T13:17:29.467Z", "seq": 435, "event": "turn.started", "summary": "turn.started"}
+{"timestamp": "2026-12-18T13:17:35.783Z", "seq": 436, "event": "item.completed", "summary": "I’ll work single-threaded, read all five files, and check the proof against the posted problem before running the reproducibility and prior-art checks. I’ll write the verdict and supporting evidence in `[redacted]_REPORT.md`."}
+{"timestamp": "2026-12-18T13:17:35.823Z", "seq": 437, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:17:36.084Z", "seq": 438, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"pwd; rg -n -i 'PC-?2930|[redacted]3|grade-a-lab|PC090065|nonequilibrium quantum annealing' <workdir> ls -la; wc -lc PROBLEM.md PROOF.md [redacted]"}
+{"timestamp": "2026-12-18T13:17:36.154Z", "seq": 439, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"pwd; rg -n -i 'PC-?2930|[redacted]3|grade-a-lab|PC090065|nonequilibrium quantum annealing' <workdir> ls -la; wc -lc PROBLEM.md PROOF.md [redacted]", "exit_code": 0, "output_excerpt": "<workdir> | total 128 | drwxr-xr-x@ 11 r  staff    352 Dec 18 21:17 . | drwxr-xr-x@ 10 r  staff    320 Dec 18 19:07 .. | -rw-r--r--@  1 r  staff      0 Dec 18 21:17 A"}
+{"timestamp": "2026-12-18T13:17:36.156Z", "seq": 440, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:17:39.614Z", "seq": 441, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:17:39.794Z", "seq": 442, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'cat -n PROBLEM.md; cat -n PROOF.md'"}
+{"timestamp": "2026-12-18T13:17:39.878Z", "seq": 443, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'cat -n PROBLEM.md; cat -n PROOF.md'", "exit_code": 0, "output_excerpt": "     1\t# PC-2930: Utility of nonequilibrium quantum annealing samples for learning and inference |      2\t |      3\t- **Field**: quantum_information / computation-and-complexity |      4\t- **Status**: open "}
+{"timestamp": "2026-12-18T13:17:39.880Z", "seq": 444, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:17:42.169Z", "seq": 445, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:17:42.334Z", "seq": 446, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'cat -n [redacted]; cat -n PC2930.lean; cat -n verify_pc2930.py'"}
+{"timestamp": "2026-12-18T13:17:42.465Z", "seq": 447, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'cat -n [redacted]; cat -n PC2930.lean; cat -n verify_pc2930.py'", "exit_code": 0, "output_excerpt": "     1\tVERDICT: GRADE_A_CANDIDATE |      2\t |      3\t# PC-2930 — A sufficient instance and schedule regime for inference |      4\t |      5\t[The statement](PROBLEM.md) asks when a gain *can* occur in a learni"}
+{"timestamp": "2026-12-18T13:17:42.467Z", "seq": 448, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:17:47.748Z", "seq": 449, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:17:47.908Z", "seq": 450, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 --version; python3 -I -B verify_pc2930.py && printf 'Python exit 0\\\\n'; base=<workdir> ls -la \\\"\"'$base\"; cat"}
+{"timestamp": "2026-12-18T13:17:49.142Z", "seq": 451, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 --version; python3 -I -B verify_pc2930.py && printf 'Python exit 0\\\\n'; base=<workdir> ls -la \\\"\"'$base\"; cat", "exit_code": 0, "output_excerpt": "Python 3.15.1 | PASS radial kernels vs Walsh sums and 24 explicit 256-state Hamiltonians | PASS noncommuting product, dimer and low-order negative controls | PASS 500 exact risk, temperature, kernel and unt"}
+{"timestamp": "2026-12-18T13:17:49.143Z", "seq": 452, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:17:55.036Z", "seq": 453, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:17:55.211Z", "seq": 454, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'set -e base=<workdir> export ELAN_TOOLCHAIN=$(cat \"$base/lean-toolchain\") export LEAN_NUM_THREADS=1 libs=(\"$base\"/.lak"}
+{"timestamp": "2026-12-18T13:17:56.827Z", "seq": 455, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'set -e base=<workdir> export ELAN_TOOLCHAIN=$(cat \"$base/lean-toolchain\") export LEAN_NUM_THREADS=1 libs=(\"$base\"/.lak", "exit_code": 0, "output_excerpt": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release) | v4.35.0 | leanprover/lean4:v4.35.0 | 'ThermalPrediction.conditionalRisk' depends on axioms: [prope"}
+{"timestamp": "2026-12-18T13:17:56.829Z", "seq": 456, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:09.576Z", "seq": 457, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:09.738Z", "seq": 458, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from pathlib import Path import re patterns={'privatePaths': r'(?i)(?:/(?:users|home|var|tmp|root|mnt|volumes|private|opt|usr|etc)/|~/|\\\\\"'$HOM"}
+{"timestamp": "2026-12-18T13:18:09.873Z", "seq": 459, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from pathlib import Path import re patterns={'privatePaths': r'(?i)(?:/(?:users|home|var|tmp|root|mnt|volumes|private|opt|usr|etc)/|~/|\\\\\"'$HOM", "exit_code": 0, "output_excerpt": "PROOF.md {'[redacted]': 0, '[redacted]': 0, '[redacted]': 0, '[redacted]': 0, '[redacted]': 0, '[pool]': 0, '[pool]': 0} | also insensitive: [] | privatePaths [] | userNet [] | hostname-like [] | format [] | PC2930.lean {'[redacted]': 0, '[redacted]': 0, "}
+{"timestamp": "2026-12-18T13:18:09.876Z", "seq": 460, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:14.962Z", "seq": 461, "event": "item.completed", "summary": "The Python verifier passed, and Lean 4.35.0 compiled all seven lemmas with warnings treated as errors. Each uses only the three stated standard axioms. I also found two distinctions that matter for the verdict. The \\(1+\\theta\\) formula applies to a rescaled loss, and the temperat"}
+{"timestamp": "2026-12-18T13:18:14.964Z", "seq": 462, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:14.968Z", "seq": 463, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:19.556Z", "seq": 464, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:27.369Z", "seq": 465, "event": "item.started", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T13:18:28.349Z", "seq": 466, "event": "item.completed", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T13:18:28.349Z", "seq": 467, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:31.565Z", "seq": 468, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:37.773Z", "seq": 469, "event": "item.started", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T13:18:39.629Z", "seq": 470, "event": "item.completed", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T13:18:39.629Z", "seq": 471, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:42.283Z", "seq": 472, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:42.299Z", "seq": 473, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:46.766Z", "seq": 474, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:46.766Z", "seq": 475, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:18:46.766Z", "seq": 476, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:18:46.772Z", "seq": 477, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:50.332Z", "seq": 478, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:50.590Z", "seq": 479, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:55.837Z", "seq": 480, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:18:56.787Z", "seq": 481, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:19:01.953Z", "seq": 482, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:19:01.953Z", "seq": 483, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'mktemp -d \"${TMPDIR%/}/pc2930-referee.XXXXXXXX\"'"}
+{"timestamp": "2026-12-18T13:19:01.953Z", "seq": 484, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'mktemp -d \"${TMPDIR%/}/pc2930-referee.XXXXXXXX\"'", "exit_code": 0, "output_excerpt": "/var/folders/21/rc7ygrhx5_jbpw0mvsdv9brm0000gn/T/pc2930-referee.upCRdD6p | "}
+{"timestamp": "2026-12-18T13:19:02.740Z", "seq": 485, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:19:10.351Z", "seq": 486, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:19:10.351Z", "seq": 487, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"curl -fsSL --max-time 20 'https://arxiv.org/list/quant-ph/2026-12?show=2000' -o quant-ph12.0 && wc -c quant-ph12.0 && grep -m 15 -E \\\"entries|<dt>|<h3>|Title:|title m"}
+{"timestamp": "2026-12-18T13:19:10.351Z", "seq": 488, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"curl -fsSL --max-time 20 'https://arxiv.org/list/quant-ph/2026-12?show=2000' -o quant-ph12.0 && wc -c quant-ph12.0 && grep -m 15 -E \\\"entries|<dt>|<h3>|Title:|title m", "exit_code": 0, "output_excerpt": " 2498993 quant-ph12.0 |       <div class='paging'>Total of 1613 entries  |     <div class='morefewer'>Showing up to 2000 entries per page: |     <dt> |       <a href =\"/abs/2612.00039\" title=\"Abstract\" id=\"26"}
+{"timestamp": "2026-12-18T13:19:11.865Z", "seq": 489, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:19:16.264Z", "seq": 490, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:19:16.264Z", "seq": 491, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"grep -m 1 -A14 -B5 'Total of' quant-ph12.0; grep -m1 -A10 'list-title' quant-ph12.0; grep 'title=\\\"Abstract\\\" id=' quant-ph12.0 | tail -4; curl -fsSL --max-time 20 'h"}
+{"timestamp": "2026-12-18T13:19:16.264Z", "seq": 492, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"grep -m 1 -A14 -B5 'Total of' quant-ph12.0; grep -m1 -A10 'list-title' quant-ph12.0; grep 'title=\\\"Abstract\\\" id=' quant-ph12.0 | tail -4; curl -fsSL --max-time 20 'h", "exit_code": 0, "output_excerpt": "  <h1>Quantum Physics</h1> |  |  | <h2>Authors and titles for December 2026 </h2> |  |       <div class='paging'>Total of 1613 entries  |     </div> |     <div class='morefewer'>Showing up to 2000 entries per page:"}
+{"timestamp": "2026-12-18T13:19:17.764Z", "seq": 493, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:19:31.539Z", "seq": 494, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:19:31.539Z", "seq": 495, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:19:31.539Z", "seq": 496, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:19:31.816Z", "seq": 497, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:19:38.913Z", "seq": 498, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:19:38.913Z", "seq": 499, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:19:38.913Z", "seq": 500, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:20:19.542Z", "seq": 501, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:20:31.879Z", "seq": 502, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:20:31.879Z", "seq": 503, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"cat > titles.py <<'PY' import sys,re,html,subprocess,pathlib,time,json from pathlib import Path def parse(path):     s=path.read_text()     total=int(re.search('Total"}
+{"timestamp": "2026-12-18T13:20:31.879Z", "seq": 504, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"cat > titles.py <<'PY' import sys,re,html,subprocess,pathlib,time,json from pathlib import Path def parse(path):     s=path.read_text()     total=int(re.search('Total", "exit_code": 0, "output_excerpt": "1613 | 218 | "}
+{"timestamp": "2026-12-18T13:20:32.572Z", "seq": 505, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:20:32.572Z", "seq": 506, "event": "item.completed", "summary": "I matched the pinned and current GitHub `CONTENTS.md` files and checked the closest entries. The three named papers cover counting, biased ground-state sampling, and temperature-controlled RBM training. I’m now checking the 2026 arXiv listings for a closer result, including work "}
+{"timestamp": "2026-12-18T13:20:37.955Z", "seq": 507, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:20:37.955Z", "seq": 508, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'python3 -B titles.py quant-ph'"}
+{"timestamp": "2026-12-18T13:20:37.955Z", "seq": 509, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'python3 -B titles.py quant-ph'", "exit_code": 0, "output_excerpt": "quant-ph 12 1613 | quant-ph 11 2227 | quant-ph 10 2258 | quant-ph 9 2331 | quant-ph 8 1723 | quant-ph 7 1932 | quant-ph 6 1714 | quant-ph 5 1712 | quant-ph 4 1698 | quant-ph 3 1729 | quant-ph 2 1277 | quant-ph 1 1279 | quant"}
+{"timestamp": "2026-12-18T13:20:40.348Z", "seq": 510, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:20:44.241Z", "seq": 511, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:20:44.241Z", "seq": 512, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"cat > screen.py <<'PY' from titles import * d={} for p in sorted(Path('.').glob('*.json')):  d.update(json.loads(p.read_text())) n,news=parse(Path(\\\"qnew\\\")) assert l"}
+{"timestamp": "2026-12-18T13:20:44.241Z", "seq": 513, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"cat > screen.py <<'PY' from titles import * d={} for p in sorted(Path('.').glob('*.json')):  d.update(json.loads(p.read_text())) n,news=parse(Path(\\\"qnew\\\")) assert l", "exit_code": 0, "output_excerpt": "Unique incl daily 21508 | annealing 133 | walk 94 | other 260 | daily: | 2612.28270 Krylov-based Quantum Sampling for Combinatorial Optimization | 2612.29264 Estimating molecular ground state energies using a qua"}
+{"timestamp": "2026-12-18T13:20:45.344Z", "seq": 514, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:20:49.087Z", "seq": 515, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:20:49.087Z", "seq": 516, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:20:49.087Z", "seq": 517, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:20:51.420Z", "seq": 518, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:20:56.913Z", "seq": 519, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:20:56.913Z", "seq": 520, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:20:56.913Z", "seq": 521, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:20:59.339Z", "seq": 522, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:21:03.645Z", "seq": 523, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:21:03.645Z", "seq": 524, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:21:03.645Z", "seq": 525, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:22:14.610Z", "seq": 526, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:22:18.682Z", "seq": 527, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:22:18.682Z", "seq": 528, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:22:18.682Z", "seq": 529, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:22:19.563Z", "seq": 530, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:22:19.563Z", "seq": 531, "event": "item.completed", "summary": "The quantum physics listing check reproduced all 21,493 monthly entries and the 218 titles on the December 18 daily page. I found a relevant frustrated-ring study that separates hit rate from sampling fairness. That distinction matters here because a thermal sampler can sometimes"}
+{"timestamp": "2026-12-18T13:22:22.122Z", "seq": 532, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:22:22.122Z", "seq": 533, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'python3 -B titles.py cs.DS stat.ML'"}
+{"timestamp": "2026-12-18T13:22:22.122Z", "seq": 534, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'python3 -B titles.py cs.DS stat.ML'", "exit_code": 0, "output_excerpt": "cs.DS 12 412 | cs.DS 11 697 | cs.DS 10 546 | cs.DS 9 480 | cs.DS 8 328 | cs.DS 7 376 | cs.DS 6 241 | cs.DS 5 271 | cs.DS 4 268 | cs.DS 3 219 | cs.DS 2 261 | cs.DS 1 151 | cs.DS total 4250 unique 4250 | stat.ML 12 502 | stat.ML 1"}
+{"timestamp": "2026-12-18T13:22:23.491Z", "seq": 535, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:22:27.969Z", "seq": 536, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:22:27.969Z", "seq": 537, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -B screen.py; grep -iE 'complexity|advantage|advantag|query|unfair|conditional variance|estimati.*risk|speedup|classical.*sampl|Gibbs.*quantum' other.txt | he"}
+{"timestamp": "2026-12-18T13:22:27.969Z", "seq": 538, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -B screen.py; grep -iE 'complexity|advantage|advantag|query|unfair|conditional variance|estimati.*risk|speedup|classical.*sampl|Gibbs.*quantum' other.txt | he", "exit_code": 0, "output_excerpt": "Unique incl daily 33127 | annealing 159 | walk 101 | other 301 | daily: | 2612.28270 Krylov-based Quantum Sampling for Combinatorial Optimization | 2612.29264 Estimating molecular ground state energies using a qu"}
+{"timestamp": "2026-12-18T13:23:02.277Z", "seq": 539, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:23:06.677Z", "seq": 540, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:23:06.677Z", "seq": 541, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:23:06.677Z", "seq": 542, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:24:51.704Z", "seq": 543, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:24:51.704Z", "seq": 544, "event": "item.completed", "summary": "The algorithms and statistics listing counts also matched. For the lower bounds, I checked whether adaptive temperatures can reveal the hidden geometry through ordinary samples. The coupling accounts for this by charging the chance that a uniform ordinary proposal lands on a hidd"}
+{"timestamp": "2026-12-18T13:24:57.820Z", "seq": 545, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:24:57.820Z", "seq": 546, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'python3 -B titles.py cond-mat.dis-nn'"}
+{"timestamp": "2026-12-18T13:24:57.820Z", "seq": 547, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'python3 -B titles.py cond-mat.dis-nn'", "exit_code": 0, "output_excerpt": "cond-mat.dis-nn 12 143 | cond-mat.dis-nn 11 196 | cond-mat.dis-nn 10 202 | cond-mat.dis-nn 9 208 | cond-mat.dis-nn 8 157 | cond-mat.dis-nn 7 150 | cond-mat.dis-nn 6 168 | cond-mat.dis-nn 5 153 | cond-mat.dis-nn 4 136"}
+{"timestamp": "2026-12-18T13:24:59.708Z", "seq": 548, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:07.198Z", "seq": 549, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:07.198Z", "seq": 550, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'python3 -B titles.py cs.LG'"}
+{"timestamp": "2026-12-18T13:25:07.198Z", "seq": 551, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'python3 -B titles.py cs.LG'", "exit_code": 0, "output_excerpt": "cs.LG 12 3890 | cs.LG 11 5853 | cs.LG 10 6931 | cs.LG 9 5900 | cs.LG 8 4123 | cs.LG 7 4097 | cs.LG 6 5234 | cs.LG 5 6574 | cs.LG 4 3901 | cs.LG 3 4531 | cs.LG 2 4672 | cs.LG 1 3464 | cs.LG total 59170 unique 59170 | "}
+{"timestamp": "2026-12-18T13:25:07.640Z", "seq": 552, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:12.002Z", "seq": 553, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:12.002Z", "seq": 554, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -B screen.py; python3 -B - <<'PY' from titles import * a={i:t for c in ['cs.LG','cond-mat.dis-nn'] for i,t in json.loads(Path(c+'.json').read_text())} b={i fo"}
+{"timestamp": "2026-12-18T13:25:12.002Z", "seq": 555, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -B screen.py; python3 -B - <<'PY' from titles import * a={i:t for c in ['cs.LG','cond-mat.dis-nn'] for i,t in json.loads(Path(c+'.json').read_text())} b={i fo", "exit_code": 0, "output_excerpt": "Unique incl daily 86150 | annealing 208 | walk 110 | other 359 | daily: | 2612.28270 Krylov-based Quantum Sampling for Combinatorial Optimization | 2612.29264 Estimating molecular ground state energies using a qu"}
+{"timestamp": "2026-12-18T13:25:13.279Z", "seq": 556, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:13.279Z", "seq": 557, "event": "item.completed", "summary": "I reproduced all five monthly category totals, covering 86,135 distinct arXiv IDs after removing cross-listings. I’m checking the closest papers in more detail and independently testing the Schrödinger evolution, since the supplied verifier checks Hamiltonian identities and resid"}
+{"timestamp": "2026-12-18T13:25:20.298Z", "seq": 558, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:20.298Z", "seq": 559, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"which -a python3; which clang; ls /opt/homebrew/bin/python* /usr/bin/python*; /usr/bin/python3 -I -B -c 'import importlib.util as u; print([str(m)+\\\" \\\"+str(u.find_sp"}
+{"timestamp": "2026-12-18T13:25:20.298Z", "seq": 560, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"which -a python3; which clang; ls /opt/homebrew/bin/python* /usr/bin/python*; /usr/bin/python3 -I -B -c 'import importlib.util as u; print([str(m)+\\\" \\\"+str(u.find_sp", "exit_code": 0, "output_excerpt": "<workdir> | /usr/bin/python3 | <workdir> | /usr/bin/clang | /opt/homebrew/bin/python3.14 | /opt/homebrew/bin/python3.14-config | /usr/bin/python3 | ['numpy False', 'scipy Fal"}
+{"timestamp": "2026-12-18T13:25:22.553Z", "seq": 561, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:31.191Z", "seq": 562, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:31.191Z", "seq": 563, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:25:31.191Z", "seq": 564, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:25:31.547Z", "seq": 565, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:36.707Z", "seq": 566, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:36.707Z", "seq": 567, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:25:36.707Z", "seq": 568, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:25:37.108Z", "seq": 569, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:59.577Z", "seq": 570, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:25:59.577Z", "seq": 571, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"/opt/homebrew/bin/python3.14 -I -B -c 'import importlib.util as u; print([str(m)+\\\" \\\"+str(u.find_spec(m)\"'!=None) for m in [\"numpy\",\"scipy\",\"mpmath\"]])'\"'; command -"}
+{"timestamp": "2026-12-18T13:25:59.577Z", "seq": 572, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"/opt/homebrew/bin/python3.14 -I -B -c 'import importlib.util as u; print([str(m)+\\\" \\\"+str(u.find_spec(m)\"'!=None) for m in [\"numpy\",\"scipy\",\"mpmath\"]])'\"'; command -", "exit_code": 0, "output_excerpt": "['numpy False', 'scipy False', 'mpmath False'] | <workdir> | /usr/bin/g++ | drwxr-xr-x  6 root  wheel  192 Apr  6  2026 /System/Library/Frameworks/Accelerate.framework | total 16 | drwxr-xr-x@  13 "}
+{"timestamp": "2026-12-18T13:26:00.107Z", "seq": 573, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:26:08.813Z", "seq": 574, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:26:08.813Z", "seq": 575, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 BLIS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 UV_CONCURRENT_DOWNLOADS=1 UV_CONCU"}
+{"timestamp": "2026-12-18T13:26:08.813Z", "seq": 576, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 BLIS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 UV_CONCURRENT_DOWNLOADS=1 UV_CONCU", "exit_code": 0, "output_excerpt": "2.5.5 | "}
+{"timestamp": "2026-12-18T13:26:10.208Z", "seq": 577, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:26:16.011Z", "seq": 578, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:26:16.011Z", "seq": 579, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"cat > dynamics.py <<'PY' import numpy as np from math import sqrt,sin,cos,comb,fsum def compute(n,d):  N=1<<n; s=n-d  z=[sum(((j*k*0+(j&k)).bit_count()%2)<<k for k in"}
+{"timestamp": "2026-12-18T13:26:16.011Z", "seq": 580, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"cat > dynamics.py <<'PY' import numpy as np from math import sqrt,sin,cos,comb,fsum def compute(n,d):  N=1<<n; s=n-d  z=[sum(((j*k*0+(j&k)).bit_count()%2)<<k for k in", "exit_code": 0, "output_excerpt": "n  theta well f          hit        dimer     zero      error    leakage |  8 0.25 0 0.5802783 0.5553538 0.12958 0.00252 0.565374 0.493201 |  8 0.25 1 0.5802783 0.5670191 0.13184 0.0052 0.571655 0.499074 | "}
+{"timestamp": "2026-12-18T13:26:17.493Z", "seq": 581, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:26:43.297Z", "seq": 582, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:26:43.297Z", "seq": 583, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:26:43.297Z", "seq": 584, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:26:45.558Z", "seq": 585, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:26:51.598Z", "seq": 586, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:26:51.598Z", "seq": 587, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:26:51.598Z", "seq": 588, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:26:52.345Z", "seq": 589, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:26:52.345Z", "seq": 590, "event": "item.completed", "summary": "I independently evolved 24 structured instances and cross-checked all six \\(n=8\\) cases against the full 256-state Hamiltonian. The small cases show substantial dimer weight, which is consistent with the theorem’s large-\\(n\\) qualifier. I also derived a spectral projection bound "}
+{"timestamp": "2026-12-18T13:26:54.986Z", "seq": 591, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:26:54.986Z", "seq": 592, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:26:54.986Z", "seq": 593, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:26:56.605Z", "seq": 594, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:01.410Z", "seq": 595, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:01.410Z", "seq": 596, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -B - <<'PY' from titles import * d={i:t for p in Path('.').glob('*.json') for i,t in json.loads(p.read_text())} for i,t in sorted(d.items()):  if re.search(r'"}
+{"timestamp": "2026-12-18T13:27:01.410Z", "seq": 597, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -B - <<'PY' from titles import * d={i:t for p in Path('.').glob('*.json') for i,t in json.loads(p.read_text())} for i,t in sorted(d.items()):  if re.search(r'", "exit_code": 0, "output_excerpt": "2601.04402 Thermodynamic significance of QUBO encoding on quantum annealers | 2601.09938 Beyond Optimization: Harnessing Quantum Annealer Dynamics for Machine Learning | 2602.21355 Identifying quantum coh"}
+{"timestamp": "2026-12-18T13:27:03.401Z", "seq": 598, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:07.443Z", "seq": 599, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:07.443Z", "seq": 600, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:27:07.443Z", "seq": 601, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:27:07.450Z", "seq": 602, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:12.176Z", "seq": 603, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:12.176Z", "seq": 604, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:27:12.176Z", "seq": 605, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:27:13.168Z", "seq": 606, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:18.778Z", "seq": 607, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:20.037Z", "seq": 608, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:24.331Z", "seq": 609, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:24.331Z", "seq": 610, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'curl -fsSL --max-time 15 https://raw.githubusercontent.com/[redacted]/math/b114a055eff859a44125453ac48797b1e16702db/CONTENTS.md -o contents.snapshot && shasum -a 256 cont"}
+{"timestamp": "2026-12-18T13:27:24.331Z", "seq": 611, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'curl -fsSL --max-time 15 https://raw.githubusercontent.com/[redacted]/math/b114a055eff859a44125453ac48797b1e16702db/CONTENTS.md -o contents.snapshot && shasum -a 256 cont", "exit_code": 0, "output_excerpt": "5199e83374beb115be652c482c23fd79f71c8666c3559a127fca580e577703c9  contents.snapshot |   672860 contents.snapshot | 156M\t. |       60 | "}
+{"timestamp": "2026-12-18T13:27:25.664Z", "seq": 612, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:33.637Z", "seq": 613, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:27:33.637Z", "seq": 614, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:27:33.637Z", "seq": 615, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:27:33.891Z", "seq": 616, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:28:25.976Z", "seq": 617, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:28:25.976Z", "seq": 618, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:28:25.976Z", "seq": 619, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T13:28:25.984Z", "seq": 620, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:28:25.984Z", "seq": 621, "event": "item.completed", "summary": "I found an additional December paper, [Performant Generative AI with Quantum Priors](https://arxiv.org/html/2612.15807v1), that uses nonthermal annealer samples in a learning task. It makes a broad claim of first use untenable. I found no matching result for the specific resonanc"}
+{"timestamp": "2026-12-18T13:29:17.647Z", "seq": 622, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:29:17.647Z", "seq": 623, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'pwd; ls -l [redacted]_REPORT.md 2>/dev/null || true; cat PROBLEM.md; git status --short -- . 2>/dev/null || true'"}
+{"timestamp": "2026-12-18T13:29:17.647Z", "seq": 624, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'pwd; ls -l [redacted]_REPORT.md 2>/dev/null || true; cat PROBLEM.md; git status --short -- . 2>/dev/null || true'", "exit_code": 0, "output_excerpt": "<workdir> | # PC-2930: Utility of nonequilibrium quantum annealing samples for learning and inference |  | - **Field**: quantum_information / computation-and-comple"}
+{"timestamp": "2026-12-18T13:29:17.654Z", "seq": 625, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:29:56.785Z", "seq": 626, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:29:56.797Z", "seq": 627, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:29:56.797Z", "seq": 628, "event": "item.completed", "summary": "The spectral check confirms that the probability outside the two resonant energy windows is \\(O(1/n)\\) throughout the pause. This does not require those windows to contain only two eigenstates. With the deep well present, the resonance occurs above the ground state. I’m recording"}
+{"timestamp": "2026-12-18T13:30:02.830Z", "seq": 629, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:03.176Z", "seq": 630, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:03.176Z", "seq": 631, "event": "item.completed", "summary": "The three lower bounds survived the checks. I also tested how close a classical algorithm can get. Choosing the Gibbs temperature that maximizes the hidden-site probability, then testing a sampled site’s partner, recovers the claimed deep-well cost scale. I’ll finish the report w"}
+{"timestamp": "2026-12-18T13:30:07.446Z", "seq": 632, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:07.446Z", "seq": 633, "event": "item.started", "summary": "file_change"}
+{"timestamp": "2026-12-18T13:30:07.446Z", "seq": 634, "event": "item.completed", "summary": "file_change"}
+{"timestamp": "2026-12-18T13:30:07.773Z", "seq": 635, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:16.820Z", "seq": 636, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:16.820Z", "seq": 637, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"wc -lwc [redacted]_REPORT.md; head -n 16 [redacted]_REPORT.md; tail -n 10 [redacted]_REPORT.md; shasum -a 256 PROBLEM.md PROOF.md [redacted] PC2930.lean verify_pc2930.py; py"}
+{"timestamp": "2026-12-18T13:30:16.820Z", "seq": 638, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"wc -lwc [redacted]_REPORT.md; head -n 16 [redacted]_REPORT.md; tail -n 10 [redacted]_REPORT.md; shasum -a 256 PROBLEM.md PROOF.md [redacted] PC2930.lean verify_pc2930.py; py", "exit_code": 0, "output_excerpt": "     143    3113   23560 [redacted]_REPORT.md | VERDICT: APPROVE_GRADE_A | P0_COUNT: 0 | P1_COUNT: 0 |  | # Independent referee report on PC-2930 |  | 18 December 2026 · Single-threaded review · All five requested fi"}
+{"timestamp": "2026-12-18T13:30:16.837Z", "seq": 639, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:20.592Z", "seq": 640, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:20.592Z", "seq": 641, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from pathlib import Path for i,l in enumerate(Path(\\\"[redacted]_REPORT.md\\\").read_text().splitlines()):  if l.count(chr(96))%2 or '§' in l: print"}
+{"timestamp": "2026-12-18T13:30:20.592Z", "seq": 642, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from pathlib import Path for i,l in enumerate(Path(\\\"[redacted]_REPORT.md\\\").read_text().splitlines()):  if l.count(chr(96))%2 or '§' in l: print", "exit_code": 0, "output_excerpt": "117 | [Source review, `IV.3](https://arxiv.org/html/2605.06857v1#S4.SS3) and [El-Yazizi and Koshka](https://www.mdpi.com/1099-4300/28/8/925) | The review motivates using output bias for a downstream t"}
+{"timestamp": "2026-12-18T13:30:20.866Z", "seq": 643, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:28.761Z", "seq": 644, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:28.761Z", "seq": 645, "event": "item.started", "summary": "file_change"}
+{"timestamp": "2026-12-18T13:30:28.761Z", "seq": 646, "event": "item.completed", "summary": "file_change"}
+{"timestamp": "2026-12-18T13:30:29.026Z", "seq": 647, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:35.966Z", "seq": 648, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:35.966Z", "seq": 649, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'cat [redacted]_REPORT.md'"}
+{"timestamp": "2026-12-18T13:30:35.966Z", "seq": 650, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'cat [redacted]_REPORT.md'", "exit_code": 0, "output_excerpt": "VERDICT: APPROVE_GRADE_A | P0_COUNT: 0 | P1_COUNT: 0 |  | # Independent referee report on PC-2930 |  | 18 December 2026 · Single-threaded review · All five requested files read in full |  | **Decision.** The construc"}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 651, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 652, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 653, "event": "item.started", "summary": "file_change"}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 654, "event": "item.completed", "summary": "file_change"}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 655, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'cat [redacted]_REPORT.md'"}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 656, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'cat [redacted]_REPORT.md'", "exit_code": 0, "output_excerpt": "VERDICT: APPROVE_GRADE_A | P0_COUNT: 0 | P1_COUNT: 0 |  | # Independent referee report on PC-2930 |  | 18 December 2026 · Single-threaded review · All five requested files read in full |  | **Decision.** The construc"}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 657, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 658, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 659, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from pathlib import Path import re tmp=Path.cwd() assert tmp.name.startswith(\\\"pc2930-referee.\\\") and tmp.parent.name==\\\"T\\\" files=list(tmp.ite"}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 660, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from pathlib import Path import re tmp=Path.cwd() assert tmp.name.startswith(\\\"pc2930-referee.\\\") and tmp.parent.name==\\\"T\\\" files=list(tmp.ite", "exit_code": 0, "output_excerpt": "Removed temporary listing and calculation files. 99 | "}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 661, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"rmdir '/var/folders/21/rc7ygrhx5_jbpw0mvsdv9brm0000gn/T/pc2930-referee.upCRdD6p'; head -n3 [redacted]_REPORT.md; shasum -a 256 [redacted]_REPORT.md\""}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 662, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"rmdir '/var/folders/21/rc7ygrhx5_jbpw0mvsdv9brm0000gn/T/pc2930-referee.upCRdD6p'; head -n3 [redacted]_REPORT.md; shasum -a 256 [redacted]_REPORT.md\"", "exit_code": 0, "output_excerpt": "VERDICT: APPROVE_GRADE_A | P0_COUNT: 0 | P1_COUNT: 0 | 2a405cebf32831b9222a06edf364556ed83f7159eba3f86d297a833a4c9a7631  [redacted]_REPORT.md | "}
+{"timestamp": "2026-12-18T13:30:36.480Z", "seq": 663, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T13:30:41.745Z", "seq": 664, "event": "item.completed", "summary": "**VERDICT: APPROVE_GRADE_A**   **P0_COUNT: 0**   **P1_COUNT: 0**  [Read the complete referee report](./[redacted]_REPORT.md)  All five pressure tests passed. Python verification and Lean compilation succeeded, with seven placeholder-free lemmas using only standard axioms. The publi"}
+{"timestamp": "2026-12-18T13:30:41.768Z", "seq": 665, "event": "turn.completed", "summary": "turn.completed"}
